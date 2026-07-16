@@ -1,5 +1,4 @@
 # facial_recognision
-Here is a clean, comprehensive README.md tailored specifically for your project based on the structure and files visible in Screenshot 2026-06-10 at 17.17.54.jpg.
 
 It includes the path-handling fix mentioned earlier, setup instructions, and a clear guide on how to add reference images.
 
